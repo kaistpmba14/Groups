@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KAIST PMBA 14기 소모임 편성</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1a1d24; --ink-soft:#5a6072; --ink-faint:#9298a8;
+  --paper:#f4f1ea; --card:#ffffff; --line:#e3ddd0; --line-soft:#ece7dc;
+  --accent:#2d5d4f; --accent-soft:#e6efe9;
+  --m:#3a6ea5; --m-bg:#eaf1f8; --f:#a8456b; --f-bg:#f8ebf1;
+  --plat:#6b5bbd; --plat-bg:#efedfa;
+  --infra:#1d8a6a; --infra-bg:#e2f3ec;
+  --mfg:#bb7a18; --mfg-bg:#faf0db;
+  --shadow:0 1px 2px rgba(26,29,36,.04),0 2px 8px rgba(26,29,36,.04);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'IBM Plex Sans KR',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;padding:0 0 4rem}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding:2.4rem 0 1.6rem;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:.6rem}
+h1{font-family:'Gowun Batang',serif;font-size:30px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+h1 .light{color:var(--ink-soft);font-weight:400}
+.sub{margin-top:.7rem;color:var(--ink-soft);font-size:14px}
+.sub b{color:var(--ink);font-weight:600}
+.tabs{position:sticky;top:0;z-index:20;background:var(--paper);display:flex;gap:2px;overflow-x:auto;padding:.9rem 0;border-bottom:1px solid var(--line);-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;padding:.5rem .95rem;border:1px solid var(--line);background:transparent;border-radius:999px;font-family:inherit;font-size:13.5px;font-weight:500;color:var(--ink-soft);cursor:pointer;white-space:nowrap;transition:all .15s ease}
+.tab:hover{border-color:var(--ink-faint);color:var(--ink)}
+.tab.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.panel-head{padding:1.5rem 0 .3rem}
+.panel-title{font-family:'Gowun Batang',serif;font-size:20px;font-weight:700;display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}
+.panel-title .count{font-family:'IBM Plex Sans KR';font-size:13px;font-weight:400;color:var(--ink-faint)}
+.panel-desc{font-size:13.5px;color:var(--ink-soft);margin-top:.35rem}
+.filters{display:flex;gap:14px;flex-wrap:wrap;padding:1rem 0 .2rem;align-items:center}
+.fgroup{display:flex;gap:6px;align-items:center}
+.fgroup-label{font-size:11px;color:var(--ink-faint);font-weight:500;letter-spacing:.04em;margin-right:2px}
+.fbtn{padding:.32rem .7rem;border:1px solid var(--line);background:var(--card);border-radius:999px;font-family:inherit;font-size:12.5px;color:var(--ink-soft);cursor:pointer;transition:all .15s;display:inline-flex;align-items:center;gap:5px}
+.fbtn:hover{border-color:var(--ink-faint)}
+.fbtn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.fdot{width:7px;height:7px;border-radius:50%}
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px;padding:1.1rem 0}
+@media(max-width:560px){.groups{grid-template-columns:1fr}}
+.gcard{background:var(--card);border:1px solid var(--line-soft);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.gcard.dim{opacity:.4}
+.gcard-top{padding:.95rem 1.1rem .8rem;border-bottom:1px solid var(--line-soft)}
+.gcard-row{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.gcard-name{font-family:'Gowun Batang',serif;font-size:17px;font-weight:700;line-height:1.3}
+.gcard-name .yrs{display:block;font-family:'IBM Plex Sans KR';font-size:11.5px;font-weight:400;color:var(--ink-faint);margin-top:2px}
+.gcard-n{font-size:12px;color:var(--ink-soft);font-weight:500;white-space:nowrap}
+.badge-bar{display:flex;gap:5px;margin-top:.65rem;flex-wrap:wrap}
+.gpill{font-size:11px;font-weight:500;padding:2px 9px;border-radius:999px;display:inline-flex;align-items:center;gap:4px}
+.gpill.m{background:var(--m-bg);color:var(--m)}
+.gpill.f{background:var(--f-bg);color:var(--f)}
+.spill{font-size:11px;font-weight:500;padding:2px 9px;border-radius:999px}
+.spill.plat{background:var(--plat-bg);color:var(--plat)}
+.spill.infra{background:var(--infra-bg);color:var(--infra)}
+.spill.mfg{background:var(--mfg-bg);color:var(--mfg)}
+.sec-divider{width:1px;align-self:stretch;background:var(--line-soft);margin:0 1px}
+.mlist{padding:.5rem .6rem .7rem}
+.mrow{display:flex;align-items:center;gap:10px;padding:.42rem .5rem;border-radius:9px;transition:background .12s}
+.mrow:hover{background:var(--paper)}
+.av{width:26px;height:26px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;position:relative}
+.av.m{background:var(--m-bg);color:var(--m)}
+.av.f{background:var(--f-bg);color:var(--f)}
+.av .secmark{position:absolute;bottom:-1px;right:-1px;width:9px;height:9px;border-radius:50%;border:1.5px solid var(--card)}
+.secmark.plat{background:var(--plat)} .secmark.infra{background:var(--infra)} .secmark.mfg{background:var(--mfg)}
+.minfo{flex:1;min-width:0}
+.mname{font-size:13.5px;font-weight:500;color:var(--ink)}
+.mname .yr{font-size:11px;color:var(--ink-faint);font-weight:400;margin-left:5px}
+.mmeta{font-size:11.5px;color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mtag{font-size:10.5px;color:var(--accent);background:var(--accent-soft);padding:1px 7px;border-radius:6px;flex-shrink:0;font-weight:500}
+.empty-note{padding:.6rem .9rem;font-size:11.5px;color:var(--ink-faint);text-align:center}
+.placeholder{text-align:center;padding:4rem 1.5rem;background:var(--card);border:1px dashed var(--line);border-radius:14px;margin:1.5rem 0}
+.placeholder .pic{font-size:34px;margin-bottom:.8rem}
+.placeholder h3{font-family:'Gowun Batang',serif;font-size:18px;font-weight:700;margin-bottom:.5rem}
+.placeholder p{color:var(--ink-soft);font-size:13.5px;max-width:380px;margin:0 auto;line-height:1.7}
+.placeholder .note{margin-top:1.2rem;font-size:12px;color:var(--ink-faint);padding-top:1rem;border-top:1px solid var(--line-soft);display:inline-block}
+footer{text-align:center;padding:2.5rem 0 0;color:var(--ink-faint);font-size:11.5px;letter-spacing:.02em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="eyebrow">KAIST Professional MBA · 14기</div>
+  <h1>동기 소모임 편성 <span class="light">미리보기</span></h1>
+  <div class="sub">전체 <b>100명</b> · 분류 기준을 선택하면 그룹별 구성을 볼 수 있습니다.</div>
+</header>
+<nav class="tabs" id="tabs">
+  <button class="tab on" data-tab="ddi">띠별</button>
+  <button class="tab" data-tab="age20">20대</button>
+  <button class="tab" data-tab="age30">30대</button>
+  <button class="tab" data-tab="age40">40대</button>
+  <button class="tab" data-tab="industry">산업별</button>
+  <button class="tab" data-tab="job">직무별</button>
+</nav>
+<div id="content"></div>
+<footer>KAIST PMBA 14기 · 소모임 편성 초안 · 2026</footer>
+</div>
+<script>
+const PEOPLE = [{"name": "고대연", "g": "M", "yr": 1988, "age": 38, "co": "LG화학", "ddi": "용", "industry": "화학/소재/배터리", "sec": "mfg", "jo30": 8}, {"name": "고요한", "g": "M", "yr": 1992, "age": 34, "co": "Amazon Services Korea", "ddi": "원숭이", "industry": "이커머스/유통", "sec": "plat", "jo30": 6}, {"name": "권동환", "g": "M", "yr": 1988, "age": 38, "co": "현대건설", "ddi": "용", "industry": "건설/중공업/에너지", "sec": "mfg", "jo30": 2}, {"name": "유소은", "g": "F", "yr": 1988, "age": 38, "co": "쿠팡", "ddi": "용", "industry": "이커머스/유통", "sec": "plat", "jo30": 7}, {"name": "권영훈", "g": "M", "yr": 1992, "age": 34, "co": "한화파워시스템", "ddi": "원숭이", "industry": "건설/중공업/에너지", "sec": "mfg", "jo30": 5}, {"name": "김가영", "g": "F", "yr": 1993, "age": 33, "co": "중앙일보", "ddi": "닭", "industry": "미디어/엔터/광고", "sec": "plat", "jo30": 8}, {"name": "김규진", "g": "M", "yr": 1992, "age": 34, "co": "현대자동차", "ddi": "원숭이", "industry": "자동차/모빌리티", "sec": "mfg", "jo30": 6}, {"name": "김기환", "g": "M", "yr": 1995, "age": 31, "co": "SK온", "ddi": "돼지", "industry": "화학/소재/배터리", "sec": "mfg", "jo30": 1}, {"name": "김동주", "g": "M", "yr": 1988, "age": 38, "co": "법무법인 세종", "ddi": "용", "industry": "컨설팅/전문서비스", "sec": "infra", "jo30": 1}, {"name": "김민석", "g": "M", "yr": 1986, "age": 40, "co": "제일기획", "ddi": "호랑이", "industry": "미디어/엔터/광고", "sec": "plat", "jo40": 1}, {"name": "김민준", "g": "M", "yr": 1992, "age": 34, "co": "IBK기업은행", "ddi": "원숭이", "industry": "금융", "sec": "infra", "jo30": 4}, {"name": "김세윤", "g": "M", "yr": 1995, "age": 31, "co": "EY한영", "ddi": "돼지", "industry": "컨설팅/전문서비스", "sec": "infra", "jo30": 2}, {"name": "유지인", "g": "F", "yr": 1996, "age": 30, "co": "서울대학교병원", "ddi": "쥐", "industry": "공공/의료/연구", "sec": "infra", "jo30": 6}, {"name": "김수정", "g": "F", "yr": 1990, "age": 36, "co": "SK", "ddi": "말", "industry": "컨설팅/전문서비스", "sec": "infra", "jo30": 3}, {"name": "김수지", "g": "F", "yr": 1992, "age": 34, "co": "비바리퍼블리카", "ddi": "원숭이", "industry": "IT/소프트웨어/통신", "sec": "plat", "jo30": 1}, {"name": "김아영", "g": "F", "yr": 1987, "age": 39, "co": "한국벤처투자", "ddi": "토끼", "industry": "금융", "sec": "infra", "jo30": 5}, {"name": "김영희", "g": "F", "yr": 1993, "age": 33, "co": "JYP엔터테인먼트", "ddi": "닭", "industry": "미디어/엔터/광고", "sec": "plat", "jo30": 2}, {"name": "김온유", "g": "F", "yr": 1993, "age": 33, "co": "APR", "ddi": "닭", "industry": "소비재/식음료", "sec": "plat", "jo30": 6}, {"name": "김윤정", "g": "F", "yr": 1989, "age": 37, "co": "한국에자이", "ddi": "뱀", "industry": "바이오/제약", "sec": "mfg", "jo30": 7}, {"name": "김은주", "g": "F", "yr": 1993, "age": 33, "co": "한경협중소기업협력센터", "ddi": "닭", "industry": "공공/의료/연구", "sec": "infra", "jo30": 2}, {"name": "김이정", "g": "F", "yr": 1981, "age": 45, "co": "대홍기획", "ddi": "닭", "industry": "미디어/엔터/광고", "sec": "plat", "jo40": 2}, {"name": "김재웅", "g": "M", "yr": 1990, "age": 36, "co": "디케이티", "ddi": "말", "industry": "전자/반도체", "sec": "mfg", "jo30": 8}, {"name": "김종주", "g": "M", "yr": 1993, "age": 33, "co": "빅히트", "ddi": "닭", "industry": "미디어/엔터/광고", "sec": "plat", "jo30": 4}, {"name": "김주희", "g": "F", "yr": 1995, "age": 31, "co": "삼성전자", "ddi": "돼지", "industry": "전자/반도체", "sec": "mfg", "jo30": 8}, {"name": "윤진열", "g": "M", "yr": 1989, "age": 37, "co": "우리금융에프앤아이", "ddi": "뱀", "industry": "금융", "sec": "infra", "jo30": 7}, {"name": "김진현", "g": "M", "yr": 1985, "age": 41, "co": "두산밥캣", "ddi": "소", "industry": "건설/중공업/에너지", "sec": "mfg", "jo40": 3}, {"name": "김태원", "g": "M", "yr": 1986, "age": 40, "co": "하이라이트브랜즈", "ddi": "호랑이", "industry": "미디어/엔터/광고", "sec": "plat", "jo40": 2}, {"name": "김택우", "g": "M", "yr": 1989, "age": 37, "co": "나래에너지서비스", "ddi": "뱀", "industry": "건설/중공업/에너지", "sec": "infra", "jo30": 5}, {"name": "김하람", "g": "M", "yr": 1988, "age": 38, "co": "티엘에스코리아", "ddi": "용", "industry": "상사/물류", "sec": "infra", "jo30": 3}, {"name": "김현수", "g": "F", "yr": 1992, "age": 34, "co": "현대엔지니어링", "ddi": "원숭이", "industry": "건설/중공업/에너지", "sec": "infra", "jo30": 4}, {"name": "이동영", "g": "M", "yr": 1993, "age": 33, "co": "현대모비스", "ddi": "닭", "industry": "자동차/모빌리티", "sec": "mfg", "jo30": 7}, {"name": "김효지", "g": "F", "yr": 1997, "age": 29, "co": "한국바스프", "ddi": "소", "industry": "화학/소재/배터리", "sec": "mfg"}, {"name": "남기원", "g": "M", "yr": 1977, "age": 49, "co": "아우다텍스인포메이션시스템스코리아", "ddi": "뱀", "industry": "IT/소프트웨어/통신", "sec": "plat", "jo40": 1}, {"name": "남인영", "g": "F", "yr": 1986, "age": 40, "co": "와이파워원", "ddi": "호랑이", "industry": "자동차/모빌리티", "sec": "mfg", "jo40": 2}, {"name": "최필성", "g": "M", "yr": 1985, "age": 41, "co": "삼성글로벌리서치", "ddi": "소", "industry": "컨설팅/전문서비스", "sec": "infra", "jo40": 3}, {"name": "류대훈", "g": "M", "yr": 1994, "age": 32, "co": "원베스트벤처투자", "ddi": "개", "industry": "금융", "sec": "infra", "jo30": 6}, {"name": "박근화", "g": "M", "yr": 1991, "age": 35, "co": "HL클레무브", "ddi": "양", "industry": "자동차/모빌리티", "sec": "mfg", "jo30": 4}, {"name": "박성하", "g": "F", "yr": 1991, "age": 35, "co": "가우스랩스", "ddi": "양", "industry": "IT/소프트웨어/통신", "sec": "plat", "jo30": 1}, {"name": "박성현", "g": "M", "yr": 1984, "age": 42, "co": "SK텔레콤", "ddi": "쥐", "industry": "IT/소프트웨어/통신", "sec": "plat", "jo40": 3}, {"name": "박주선", "g": "M", "yr": 1991, "age": 35, "co": "미래에셋자산운용", "ddi": "양", "industry": "금융", "sec": "infra", "jo30": 1}, {"name": "최혜원", "g": "F", "yr": 1994, "age": 32, "co": "세일즈포스코리아", "ddi": "개", "industry": "IT/소프트웨어/통신", "sec": "plat", "jo30": 4}, {"name": "서정은", "g": "F", "yr": 1990, "age": 36, "co": "CJ제일제당", "ddi": "말", "industry": "소비재/식음료", "sec": "mfg", "jo30": 5}, {"name": "송주섭", "g": "M", "yr": 1986, "age": 40, "co": "카카오", "ddi": "호랑이", "industry": "IT/소프트웨어/통신", "sec": "plat", "jo40": 2}, {"name": "신재은", "g": "F", "yr": 1991, "age": 35, "co": "삼성물산", "ddi": "양", "industry": "상사/물류", "sec": "infra", "jo30": 7}, {"name": "신해린", "g": "F", "yr": 1989, "age": 37, "co": "동아에스티", "ddi": "뱀", "industry": "바이오/제약", "sec": "mfg", "jo30": 7}, {"name": "심성태", "g": "M", "yr": 1985, "age": 41, "co": "구다이글로벌", "ddi": "소", "industry": "소비재/식음료", "sec": "mfg", "jo40": 2}, {"name": "권순찬", "g": "M", "yr": 1994, "age": 32, "co": "Tokyo Electron Korea", "ddi": "개", "industry": "전자/반도체", "sec": "mfg", "jo30": 3}, {"name": "양경준", "g": "M", "yr": 1988, "age": 38, "co": "서울대학교병원", "ddi": "용", "industry": "공공/의료/연구", "sec": "infra", "jo30": 7}, {"name": "양보윤", "g": "F", "yr": 1991, "age": 35, "co": "한화솔루션", "ddi": "양", "industry": "화학/소재/배터리", "sec": "mfg", "jo30": 8}, {"name": "양태훈", "g": "M", "yr": 1991, "age": 35, "co": "메리츠증권", "ddi": "양", "industry": "금융", "sec": "infra", "jo30": 3}, {"name": "여한울", "g": "M", "yr": 1988, "age": 38, "co": "법원", "ddi": "용", "industry": "공공/의료/연구", "sec": "infra", "jo30": 5}, {"name": "윤성민", "g": "F", "yr": 1991, "age": 35, "co": "커먼컴퓨터", "ddi": "양", "industry": "IT/소프트웨어/통신", "sec": "plat", "jo30": 3}, {"name": "원성재", "g": "M", "yr": 1992, "age": 34, "co": "블랙펄자산운용", "ddi": "원숭이", "industry": "금융", "sec": "infra", "jo30": 2}, {"name": "이주혜", "g": "F", "yr": 1997, "age": 29, "co": "Ciena", "ddi": "소", "industry": "전자/반도체", "sec": "mfg"}, {"name": "정현주", "g": "F", "yr": 1984, "age": 42, "co": "바이브온코퍼레이션", "ddi": "쥐", "industry": "IT/소프트웨어/통신", "sec": "plat", "jo40": 3}, {"name": "윤명옥", "g": "F", "yr": 1978, "age": 48, "co": "유니티테크놀로지스코리아", "ddi": "말", "industry": "IT/소프트웨어/통신", "sec": "plat", "jo40": 3}, {"name": "황서현", "g": "F", "yr": 1998, "age": 28, "co": "LG에너지솔루션", "ddi": "호랑이", "industry": "화학/소재/배터리", "sec": "mfg"}, {"name": "윤지원", "g": "M", "yr": 1995, "age": 31, "co": "현대백화점", "ddi": "돼지", "industry": "이커머스/유통", "sec": "plat", "jo30": 2}, {"name": "김소민", "g": "F", "yr": 1995, "age": 31, "co": "쇼피코리아", "ddi": "돼지", "industry": "이커머스/유통", "sec": "plat", "jo30": 2}, {"name": "김지수", "g": "F", "yr": 1991, "age": 35, "co": "이지스투자파트너스", "ddi": "양", "industry": "금융", "sec": "infra", "jo30": 6}, {"name": "이서윤", "g": "F", "yr": 1988, "age": 38, "co": "AIA생명", "ddi": "용", "industry": "금융", "sec": "infra", "jo30": 7}, {"name": "이수현", "g": "F", "yr": 1995, "age": 31, "co": "LG에너지솔루션", "ddi": "돼지", "industry": "화학/소재/배터리", "sec": "mfg", "jo30": 2}, {"name": "이승재", "g": "M", "yr": 1986, "age": 40, "co": "제일기획", "ddi": "호랑이", "industry": "미디어/엔터/광고", "sec": "plat", "jo40": 3}, {"name": "이원태", "g": "M", "yr": 1989, "age": 37, "co": "포스코인터내셔널", "ddi": "뱀", "industry": "상사/물류", "sec": "infra", "jo30": 1}, {"name": "이정환", "g": "M", "yr": 1990, "age": 36, "co": "바이비", "ddi": "말", "industry": "이커머스/유통", "sec": "plat", "jo30": 3}, {"name": "김현호", "g": "M", "yr": 1986, "age": 40, "co": "마켓컬리", "ddi": "호랑이", "industry": "이커머스/유통", "sec": "plat", "jo40": 1}, {"name": "이준희", "g": "M", "yr": 1992, "age": 34, "co": "딜로이트컨설팅", "ddi": "원숭이", "industry": "컨설팅/전문서비스", "sec": "infra", "jo30": 8}, {"name": "이채한", "g": "F", "yr": 1992, "age": 34, "co": "코스맥스", "ddi": "원숭이", "industry": "소비재/식음료", "sec": "mfg", "jo30": 4}, {"name": "이하늬", "g": "F", "yr": 1989, "age": 37, "co": "CJ제일제당", "ddi": "뱀", "industry": "소비재/식음료", "sec": "mfg", "jo30": 3}, {"name": "이효진", "g": "F", "yr": 1989, "age": 37, "co": "한국콘텐츠진흥원", "ddi": "뱀", "industry": "공공/의료/연구", "sec": "infra", "jo30": 1}, {"name": "임기태", "g": "M", "yr": 1989, "age": 37, "co": "프론티어글로벌", "ddi": "뱀", "industry": "상사/물류", "sec": "infra", "jo30": 3}, {"name": "임난희", "g": "F", "yr": 1991, "age": 35, "co": "종근당건강", "ddi": "양", "industry": "바이오/제약", "sec": "mfg", "jo30": 6}, {"name": "장구연", "g": "M", "yr": 1989, "age": 37, "co": "롯데케미칼", "ddi": "뱀", "industry": "화학/소재/배터리", "sec": "mfg", "jo30": 6}, {"name": "도유진", "g": "F", "yr": 1990, "age": 36, "co": "벡톤디킨슨코리아", "ddi": "말", "industry": "바이오/제약", "sec": "mfg", "jo30": 1}, {"name": "전상석", "g": "M", "yr": 1992, "age": 34, "co": "동아ST", "ddi": "원숭이", "industry": "바이오/제약", "sec": "mfg", "jo30": 3}, {"name": "전은진", "g": "F", "yr": 1999, "age": 27, "co": "SSG닷컴", "ddi": "토끼", "industry": "이커머스/유통", "sec": "plat"}, {"name": "정보람", "g": "F", "yr": 1985, "age": 41, "co": "송정회계법인", "ddi": "소", "industry": "컨설팅/전문서비스", "sec": "infra", "jo40": 3}, {"name": "정시훈", "g": "M", "yr": 1992, "age": 34, "co": "에이치디씨자산운용", "ddi": "원숭이", "industry": "금융", "sec": "infra", "jo30": 6}, {"name": "정지서", "g": "M", "yr": 1991, "age": 35, "co": "우리자산운용", "ddi": "양", "industry": "금융", "sec": "infra", "jo30": 4}, {"name": "정직한", "g": "M", "yr": 1986, "age": 40, "co": "우리금융경영연구소", "ddi": "호랑이", "industry": "컨설팅/전문서비스", "sec": "infra", "jo40": 1}, {"name": "안석준", "g": "M", "yr": 1985, "age": 41, "co": "PWC컨설팅", "ddi": "소", "industry": "컨설팅/전문서비스", "sec": "infra", "jo40": 2}, {"name": "최형재", "g": "M", "yr": 1994, "age": 32, "co": "삼성국민취업아카데미", "ddi": "개", "industry": "공공/의료/연구", "sec": "infra", "jo30": 4}, {"name": "조정옥", "g": "F", "yr": 1991, "age": 35, "co": "디스트릭트코리아", "ddi": "양", "industry": "미디어/엔터/광고", "sec": "plat", "jo30": 5}, {"name": "조현석", "g": "M", "yr": 1993, "age": 33, "co": "드링크인터내셔널", "ddi": "닭", "industry": "소비재/식음료", "sec": "mfg", "jo30": 2}, {"name": "조현지", "g": "F", "yr": 1992, "age": 34, "co": "삼성웰스토리", "ddi": "원숭이", "industry": "소비재/식음료", "sec": "plat", "jo30": 7}, {"name": "조훈현", "g": "M", "yr": 1986, "age": 40, "co": "이랜드그룹", "ddi": "호랑이", "industry": "이커머스/유통", "sec": "plat", "jo40": 2}, {"name": "지익준", "g": "M", "yr": 1983, "age": 43, "co": "해성디에스", "ddi": "돼지", "industry": "전자/반도체", "sec": "mfg", "jo40": 1}, {"name": "진정민", "g": "F", "yr": 1999, "age": 27, "co": "다우기술", "ddi": "토끼", "industry": "IT/소프트웨어/통신", "sec": "plat"}, {"name": "최승은", "g": "F", "yr": 1979, "age": 47, "co": "케이던스디자인시스템즈아일랜드리미티드", "ddi": "양", "industry": "전자/반도체", "sec": "mfg", "jo40": 1}, {"name": "최승호", "g": "M", "yr": 1990, "age": 36, "co": "케이뱅크은행", "ddi": "말", "industry": "금융", "sec": "infra", "jo30": 1}, {"name": "최은빈", "g": "M", "yr": 1991, "age": 35, "co": "인텔코리아", "ddi": "양", "industry": "전자/반도체", "sec": "mfg", "jo30": 2}, {"name": "최은수", "g": "F", "yr": 1996, "age": 30, "co": "무신사페이먼츠", "ddi": "쥐", "industry": "IT/소프트웨어/통신", "sec": "plat", "jo30": 8}, {"name": "오정규", "g": "M", "yr": 1989, "age": 37, "co": "한화", "ddi": "뱀", "industry": "건설/중공업/에너지", "sec": "mfg", "jo30": 4}, {"name": "장정우", "g": "M", "yr": 1992, "age": 34, "co": "현대글로비스", "ddi": "원숭이", "industry": "상사/물류", "sec": "infra", "jo30": 8}, {"name": "변호준", "g": "M", "yr": 1987, "age": 39, "co": "코오롱모터스", "ddi": "토끼", "industry": "자동차/모빌리티", "sec": "plat", "jo30": 1}, {"name": "홍찬희", "g": "M", "yr": 1994, "age": 32, "co": "리메드", "ddi": "개", "industry": "바이오/제약", "sec": "mfg", "jo30": 5}, {"name": "정희운", "g": "F", "yr": 1995, "age": 31, "co": "비하이인베스트먼트", "ddi": "돼지", "industry": "금융", "sec": "infra", "jo30": 8}, {"name": "황인덕", "g": "F", "yr": 1984, "age": 42, "co": "호텔롯데", "ddi": "쥐", "industry": "소비재/식음료", "sec": "plat", "jo40": 1}, {"name": "황준석", "g": "M", "yr": 1990, "age": 36, "co": "굿워크랩", "ddi": "말", "industry": "미디어/엔터/광고", "sec": "plat", "jo30": 5}, {"name": "황현경", "g": "F", "yr": 1990, "age": 36, "co": "한국도로공사", "ddi": "말", "industry": "공공/의료/연구", "sec": "infra", "jo30": 5}];
+const ZOD_ORDER=['쥐','소','호랑이','토끼','용','뱀','말','양','원숭이','닭','개','돼지'];
+const ZOD_EMOJI={쥐:'🐭',소:'🐂',호랑이:'🐯',토끼:'🐰',용:'🐲',뱀:'🐍',말:'🐴',양:'🐑',원숭이:'🐒',닭:'🐓',개:'🐶',돼지:'🐗'};
+const IND_ORDER=['금융','IT/소프트웨어/통신','미디어/엔터/광고','이커머스/유통','컨설팅/전문서비스','소비재/식음료','화학/소재/배터리','공공/의료/연구','전자/반도체','건설/중공업/에너지','바이오/제약','자동차/모빌리티','상사/물류'];
+const SEC_LABEL={plat:'플랫폼',infra:'인프라',mfg:'제조'};
+let filterG='all', filterS='all';
+
+function av(p){return `<div class="av ${p.g==='M'?'m':'f'}">${p.name[0]}<span class="secmark ${p.sec}"></span></div>`}
+function genderCount(a){const m=a.filter(p=>p.g==='M').length;return{m,f:a.length-m}}
+function secCount(a){return{plat:a.filter(p=>p.sec==='plat').length,infra:a.filter(p=>p.sec==='infra').length,mfg:a.filter(p=>p.sec==='mfg').length}}
+
+function memberRow(p,showTag){
+  const tag=showTag?`<span class="mtag">${showTag(p)}</span>`:'';
+  return `<div class="mrow" data-g="${p.g}" data-s="${p.sec}">
+    ${av(p)}
+    <div class="minfo"><div class="mname">${p.name}<span class="yr">${p.yr}</span></div><div class="mmeta">${p.co}</div></div>
+    ${tag}</div>`;
+}
+function groupCard(title,subtitle,members,showTag){
+  const {m,f}=genderCount(members); const sc=secCount(members);
+  const gPills=(m?`<span class="gpill m">남 ${m}</span>`:'')+(f?`<span class="gpill f">여 ${f}</span>`:'');
+  const sPills=['plat','infra','mfg'].filter(k=>sc[k]>0).map(k=>`<span class="spill ${k}">${SEC_LABEL[k]} ${sc[k]}</span>`).join('');
+  return `<div class="gcard" data-members='${JSON.stringify(members.map(p=>({g:p.g,s:p.sec})))}'>
+    <div class="gcard-top">
+      <div class="gcard-row"><div class="gcard-name">${title}${subtitle?`<span class="yrs">${subtitle}</span>`:''}</div><div class="gcard-n">${members.length}명</div></div>
+      <div class="badge-bar">${gPills}<span class="sec-divider"></span>${sPills}</div>
+    </div>
+    <div class="mlist">${members.map(p=>memberRow(p,showTag)).join('')}</div>
+  </div>`;
+}
+function filterBar(){
+  const g=v=>`<button class="fbtn ${filterG===v?'on':''}" onclick="setG('${v}',event)">`;
+  const s=v=>`<button class="fbtn ${filterS===v?'on':''}" onclick="setS('${v}',event)">`;
+  return `<div class="filters">
+    <div class="fgroup"><span class="fgroup-label">성별</span>
+      ${g('all')}전체</button>${g('M')}<span class="fdot" style="background:var(--m)"></span>남</button>${g('F')}<span class="fdot" style="background:var(--f)"></span>여</button></div>
+    <div class="fgroup"><span class="fgroup-label">섹터</span>
+      ${s('all')}전체</button>${s('plat')}<span class="fdot" style="background:var(--plat)"></span>플랫폼</button>${s('infra')}<span class="fdot" style="background:var(--infra)"></span>인프라</button>${s('mfg')}<span class="fdot" style="background:var(--mfg)"></span>제조</button></div>
+  </div>`;
+}
+function applyFilter(){
+  document.querySelectorAll('.mrow').forEach(r=>{
+    const okG=filterG==='all'||r.dataset.g===filterG;
+    const okS=filterS==='all'||r.dataset.s===filterS;
+    r.style.display=(okG&&okS)?'':'none';
+  });
+  // dim cards with no visible members
+  document.querySelectorAll('.gcard').forEach(c=>{
+    const vis=[...c.querySelectorAll('.mrow')].some(r=>r.style.display!=='none');
+    c.classList.toggle('dim',!vis);
+  });
+}
+function setG(v,e){filterG=v;e.target.closest('.fgroup').querySelectorAll('.fbtn').forEach(b=>b.classList.remove('on'));e.target.closest('.fbtn').classList.add('on');applyFilter()}
+function setS(v,e){filterS=v;e.target.closest('.fgroup').querySelectorAll('.fbtn').forEach(b=>b.classList.remove('on'));e.target.closest('.fbtn').classList.add('on');applyFilter()}
+
+const sortAge=(a,b)=>a.yr-b.yr||a.name.localeCompare(b.name,'ko');
+const RENDER={
+  ddi(){
+    let cards='';
+    ZOD_ORDER.forEach(z=>{
+      const mem=PEOPLE.filter(p=>p.ddi===z).sort(sortAge); if(!mem.length)return;
+      const yrs=[...new Set(mem.map(p=>p.yr))].sort();
+      cards+=groupCard(`${ZOD_EMOJI[z]} ${z}띠`, yrs.length>1?`${yrs.join(' · ')}년생`:`${yrs[0]}년생`, mem, p=>p.industry);
+    });
+    return head('띠별 분류','12지 순 · 동갑 아닌 띠는 출생연도 병기','같은 띠라도 12년 터울이 섞일 수 있어 출생연도를 함께 표시했습니다. 태그는 소속 산업입니다.')+filterBar()+`<div class="groups">${cards}</div>`;
+  },
+  age20(){
+    const mem=PEOPLE.filter(p=>p.age<30).sort(sortAge);
+    const card=groupCard('20대','1997 · 1998 · 1999년생', mem, p=>p.industry);
+    return head('20대 소모임','단일 그룹 · 5명','인원이 적어 조를 나누지 않고 한 그룹으로 두었습니다. 태그는 소속 산업입니다.')+filterBar()+`<div class="groups">${card}</div>`;
+  },
+  age30(){
+    let cards=''; for(let g=1;g<=8;g++){cards+=groupCard(`${g}조`,null,PEOPLE.filter(p=>p.jo30===g).sort(sortAge),p=>p.industry)}
+    return head('30대 소모임','8개 조 · 74명','성별·섹터가 한쪽으로 쏠리지 않도록 균형 배분했습니다. 태그는 소속 산업입니다.')+filterBar()+`<div class="groups">${cards}</div>`;
+  },
+  age40(){
+    let cards=''; for(let g=1;g<=3;g++){cards+=groupCard(`${g}조`,null,PEOPLE.filter(p=>p.jo40===g).sort(sortAge),p=>p.industry)}
+    return head('40대 소모임','3개 조 · 21명','여성 7명·플랫폼 직군 쏠림을 고려해 가능한 범위에서 고르게 나눴습니다.')+filterBar()+`<div class="groups">${cards}</div>`;
+  },
+  industry(){
+    let cards=''; IND_ORDER.forEach(ind=>{const mem=PEOPLE.filter(p=>p.industry===ind).sort(sortAge);if(mem.length)cards+=groupCard(ind,null,mem,p=>p.age+'세')});
+    return head('산업별 분류','13개 카테고리 · 100명','소속사를 기준으로 산업을 재분류했습니다. 태그는 나이입니다.')+filterBar()+`<div class="groups">${cards}</div>`;
+  },
+  job(){
+    return head('직무별 분류','데이터 확보 후 편성 예정','')+`<div class="placeholder"><div class="pic">🗂️</div><h3>직무 데이터를 모으는 중입니다</h3><p>명단에 직무 정보가 아직 없어 직무별 소모임은 편성하지 못했습니다. 동기들에게 직무를 받은 뒤 다른 탭과 같은 방식으로 그룹을 구성할 예정입니다.</p><span class="note">예정 분류 예시 · 기획/전략 · 마케팅 · 영업 · 재무/회계 · 개발/엔지니어링 · 운영 · 연구</span></div>`;
+  }
+};
+function head(t,c,d){return `<div class="panel-head"><div class="panel-title">${t}<span class="count">${c}</span></div>${d?`<div class="panel-desc">${d}</div>`:''}</div>`}
+function show(tab){filterG='all';filterS='all';document.getElementById('content').innerHTML=RENDER[tab]();applyFilter()}
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));b.classList.add('on');show(b.dataset.tab);window.scrollTo({top:0,behavior:'smooth'})});
+show('ddi');
+</script>
+</body>
+</html>
